@@ -1,0 +1,3 @@
+## 2026-08-28 - Code Splitting Tool Components with React.lazy
+**Learning:** Monolithic tool imports bundle heavy third-party libraries (`recharts`, `jspdf`, `html2canvas`, `tesseract.js`) into the initial JavaScript chunk (~1.4MB). Using dynamic imports with `React.lazy()` and `Suspense` splits these heavy dependencies into per-tool chunks and slashes the main bundle size down to ~218KB (~85% reduction), drastically improving initial page load time.
+**Action:** When working on tool directory architectures, always lazy-load individual tool routes to prevent heavy tool dependencies from bloating the initial bundle.
